@@ -1,0 +1,34 @@
+# 忽略本地环境变量
+.env
+.env.local
+.env.*.local
+
+# 忽略依赖目录
+node_modules/
+
+# Vite 构建产物
+dist/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+.trae/
+
+# 用户自定义背景音乐（版权原因不提交）
+public/audio/bgm.mp3
+public/audio/*.mp3
+public/audio/*.ogg
+public/audio/*.wav
+!public/audio/README.md
